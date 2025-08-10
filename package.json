@@ -1,0 +1,11 @@
+{
+  "name": "hello-world-nodejs-app",
+  "version": "1.0.0",
+  "description": "A basic Node.js hello world application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
